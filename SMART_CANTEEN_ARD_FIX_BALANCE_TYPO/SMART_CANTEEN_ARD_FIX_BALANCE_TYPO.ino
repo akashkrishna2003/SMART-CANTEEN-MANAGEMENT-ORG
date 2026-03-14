@@ -1,6 +1,5 @@
 /*
- * Smart Canteen Management System - Arduino Controller
- * Optimized for low RAM usage on Arduino Uno/Nano
+ * Smart Canteen Management System - 
  */
 
 #include <Wire.h>
