@@ -1,8 +1,6 @@
 /*
  * Smart Canteen Management System - ESP-01 Web Server
- * Handles WiFi connectivity, Web Interface, User/Menu Management, Kitchen Panel
- * 
- * Communication with Arduino via Serial (TX/RX)
+ * Handles WiFi And Internet
  */
 
 #include <ESP8266WiFi.h>
