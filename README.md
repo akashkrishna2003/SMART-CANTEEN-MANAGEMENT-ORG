@@ -15,7 +15,7 @@ This repository contains firmware for:
 
 ## Requirements
 
-- Arduino IDE (latest stable version recommended)
+- Arduino IDE 
 - Required board package for your ESP board (for example ESP8266 or ESP32)
 - USB cable and drivers for your board
 - Any libraries used by the sketches (install from Arduino Library Manager if prompted)
