@@ -6,14 +6,9 @@ This repository contains firmware for:
 - Arduino-side logic (order handling, display/control flow, date-based flow as implemented in sketch)
 - ESP-side logic (network communication and kitchen-ready workflow)
 
----
 
-## ⚡ Quick Start Cheat Sheet
+ Essential Connections
 
-**Building Time:** 4-6 hours | **Soldering Time:** 2-3 hours (optional)
-
-### Essential Connections (Copy This!)
-```
 Arduino D9 → RFID SS        | Arduino A1 → Buzzer
 Arduino D13 → RFID SCK      | Arduino A2 → Green LED  
 Arduino D11 → RFID MOSI     | Arduino A3 → Red LED
@@ -106,8 +101,7 @@ The Smart Canteen Management System is a **distributed IoT solution** with:
 3. **Serial Communication** - Real-time bidirectional communication between devices
 
 ```
-[RFID Card] → [Arduino Terminal] ←→ [Serial] ←→ [ESP-01 WebServer] → [Client/Admin]
-[Keypad] → [LCD Display] & [Buzzer] ←→ [9600 baud] ←→ [WiFi Network]
+
 ```
 
 ## Requirements
@@ -153,7 +147,7 @@ IPAddress gateway(10, 29, 113, 1);
 ### Step 2: Upload Arduino Firmware
 1. Open Arduino IDE
 2. Open `SMART_CANTEEN_ARD_WITH_DATE.ino`
-3. Select: **Tools → Board → Arduino Mega 2560** (or your board type)
+3. Select: **Tools → Board → Arduino uno
 4. Select: **Tools → Port → COM[X]**
 5. Click **Verify** to compile
 6. Click **Upload** to flash
@@ -764,14 +758,7 @@ When updating code:
 
 ### Power Supply Considerations
 
-This system needs stable power. Here's what NOT to do:
-
-- ❌ Don't use cheap USB power banks - they have noisy output
-- ❌ Don't use wall adapters with long thin cables
-- ❌ Don't skip the electrolytic capacitors - they're not optional
-- ❌ Don't daisy-chain multiple regulators on one power supply
-
-**DO:** Use a dedicated 12V 2A+ power supply with thick cables and proper heatsinks.
+ Use a dedicated 12V 2A+ power supply with thick cables and proper heatsinks.
 
 ### EEPROM Data Storage (ESP)
 
@@ -1151,14 +1138,8 @@ A: Currently there's no encryption (proof-of-concept setup). For production, add
 
 Thank you for choosing the Smart Canteen Management System! This documentation should cover 95% of your setup and troubleshooting needs. If you encounter issues not covered here, refer to the individual code comments and the circuit diagrams in the `PCB/` folder.
 
-**Remember:**
-- Take your time during assembly - rushing leads to mistakes
-- Test each component as you add it
-- Don't hesitate to ask for help in electronics forums
-- Document any customizations you make
-- Share your success with others!
 
-Happy building! 🚀
+
 
 ## Git Quick Commands
 
